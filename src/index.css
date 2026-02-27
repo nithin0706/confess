@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bungee&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", sans-serif;
+  --font-chunky: "Bungee", cursive;
+  --font-archivo: "Archivo Black", sans-serif;
+  
+  --color-primary: #0df20d;
+  --color-background-light: #fefce8;
+  --color-background-dark: #102210;
+}
+
+@layer components {
+  .neo-brutalism {
+    box-shadow: 4px 4px 0px 0px rgba(0,0,0,1);
+  }
+  
+  .neo-brutalism-button {
+    box-shadow: 6px 6px 0px 0px rgba(0,0,0,1);
+    transition: transform 0.1s, box-shadow 0.1s;
+  }
+  
+  .neo-brutalism-button:active {
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0px 0px rgba(0,0,0,1);
+  }
+
+  .floating-icon {
+    position: absolute;
+    pointer-events: none;
+    opacity: 0.15;
+    z-index: 0;
+  }
+}
+
+body {
+  @apply bg-background-light font-display text-slate-900 min-h-screen;
+}
